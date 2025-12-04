@@ -1,0 +1,141 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --themePrimary: red;
+    --themeSecondary: #d30404;
+    --ffPrimary: sans-serif;
+}
+
+body {
+    background-color: #f3f3f3;
+    font-family: var(--ffPrimary);
+    line-height: 1.5;
+}
+h1, h2, h3, h4, h5, h6, p{
+    margin-bottom: 1rem;
+}
+img{
+    display: block;
+}
+.header_wrapper {
+    background-color: white;
+    padding-block: 1rem;
+}
+
+.brand_logo img {
+    width: auto;
+    height: 3rem;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding-inline: 1rem;
+}
+
+.header_inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header_inner ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 2rem;
+}
+
+.header_inner ul a {
+    text-decoration: none;
+    color: black;
+}
+
+.header_inner ul a:hover {
+    color: var(--themePrimary);
+    text-decoration: underline;
+}
+
+.btn {
+    /* display: inline-block; */
+    background-color: var(--themePrimary);
+    color: white;
+    border: var(--themePrimary) 1px solid;
+    border-radius: .25rem;
+    padding: .5rem 1rem;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.btn:hover {
+    background-color: var(--themeSecondary);
+    border: var(--themeSecondary) 1px solid;
+}
+
+.service_sec {
+    padding-block: 4rem;
+}
+
+.services_cards-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.svc_card {
+    --colSpace: .5rem;
+    --flexVal: 33.333333%;
+    flex: var(--flexVal);
+    max-width: var(--flexVal);
+    padding-inline: var(--colSpace);
+     margin-bottom:  calc(var(--colSpace)*2);
+}
+.svc_card figure {
+    background-color: white;
+    border-radius: .5rem;
+    /* margin-bottom: 1rem; */
+    overflow: hidden;
+}
+
+.svc_card figure figcaption {
+    padding: 1rem;
+}
+.svc_card img {
+    width: 100%;
+    height: auto;
+}
+
+.svc_card a {
+    color: var(--themePrimary);
+    text-decoration: none;
+}
+.svc_card p {
+  max-height: 4.7rem; 
+  overflow: hidden;
+  text-overflow: ellipsis!important;
+}    
+/* .svc_card p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}    */
+@media (max-width: 767.98px) {
+    .svc_card{
+     --flexVal: 50%;
+    }
+     .svc_card figure{
+     background-color: gainsboro;
+    }
+}
+@media (max-width: 575.98px) {
+    .svc_card{
+     --flexVal: 100%;
+    }
+}
